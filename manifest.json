@@ -2,7 +2,7 @@
   "name": "نظام إدارة السوبر ماركت",
   "short_name": "سوبر ماركت",
   "description": "نظام كامل لإدارة السوبر ماركت",
-  "start_url": "./supermarket-app.html",
+  "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#1a5f7a",
